@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Django
+db.sqlite3
+media/
+static/
+
+# RAG / AI
+chroma_db/
+.cache/
+
+# IDEs
+.vscode/
+.idea/

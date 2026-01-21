@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+
+{% block title %}Login | AI Platform{% endblock %}
+
+{% block content %}
+<div class="auth-container">
+    <div class="auth-card glass">
+        <h1 class="gradient-text" style="text-align: center;">Welcome Back</h1>
+        <p style="color: var(--text-dim); margin-bottom: 2rem; text-align: center;">Please enter your details to sign
+            in.</p>
+        <form method="POST">
+            {% csrf_token %}
+            {{ form.as_p }}
+            <button type="submit" style="margin-top: 1rem;">Sign In</button>
+        </form>
+        <div class="links"
+            style="margin-top: 2rem; border-top: 1px solid var(--border); padding-top: 1.5rem; color: var(--text-dim); font-size: 0.875rem; text-align: center;">
+            Don't have an account? <a href="{% url 'register' %}"
+                style="color: var(--primary); text-decoration: none; font-weight: 600;">Create one</a>
+        </div>
+    </div>
+</div>
+{% endblock %}

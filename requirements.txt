@@ -1,0 +1,8 @@
+Django>=5.0
+haystack-ai>=2.0
+chroma-haystack
+sentence-transformers
+pypdf
+openai
+python-dotenv
+whitenoise
